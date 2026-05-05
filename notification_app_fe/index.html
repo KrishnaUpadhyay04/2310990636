@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Notification App</title>
+</head>
+<body>
+  <h1>Notification System</h1>
+  <p>Frontend placeholder for notification system.</p>
+
+  <button onclick="callBackend()">Test Backend</button>
+
+  <script>
+    async function callBackend() {
+      try {
+        const res = await fetch("http://localhost:5000/");
+        const data = await res.text();
+        alert(data);
+      } catch (err) {
+        alert("Error connecting to backend");
+      }
+    }
+  </script>
+</body>
+</html>
